@@ -1,0 +1,144 @@
+.ser-trans{
+    background-color: var(--pink); 
+}
+
+.contenido__ser-trans {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 40px;
+    gap: 60px; 
+}   
+
+p {
+    align-items: center;
+}
+
+.sertransh2 {
+    width: 100%;             /* Força o título a ocupar toda a largura disponível */
+    max-width: 950px;        /* Deixa exatamente na mesma largura limite do seu Card */
+    text-align: right;       /* Alinha o texto interno para o lado direito */
+    box-sizing: border-box;  /* Garante que as margens e paddings fiquem corretos */
+    margin-bottom: 20px;     /* Cria um espaçamento saudável entre o título e o card */
+}
+
+
+.corazon {
+    align-self: flex-start;          /* Lo mantiene alineado arriba */
+    background-color: var(--yellow); /* Cambia el fondo a amarillo usando tu variable */
+    border: 3px solid var(--navy);   /* Borda gruesa para el estilo brutalista */
+    border-radius: var(--radius-circle); /* Tu variable del 50% para que sea redondo */
+    width: 65px;                     /* Tamaño ideal simétrico de ancho */
+    height: 65px;                    /* Tamaño ideal simétrico de alto */
+    min-width: 65px;                 /* Evita que se deforme o aplaste */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;                   /* Deja espacio interno para que el corazón se vea pequeño */
+    box-shadow: 2px 2px 0 var(--navy); /* Pequeña sombra sólida igual a la de la imagen */
+}
+
+.corazon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Contenedor Flexbox para poner el corazón y el texto juntos en la misma línea */
+.texto-header {
+    display: flex;
+    align-items: flex-start; /* Alinea los topes superiores */
+    gap: 20px;               /* Separación entre el círculo amarillo y el texto */
+}
+
+/* Configuración interna del Card */
+.card__ser-trans {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Crea una separación vertical idéntica entre los bloques internos */
+    width: 100%;
+    max-width: 950px;
+}
+
+/* El nuevo contenedor de los spans que soluciona tu alineación */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap; /* Si las pílulas no caben en una sola fila en móviles, bajan de forma ordenada */
+    gap: 12px;       /* Controla de forma exacta la separación entre cada span sin usar margins individuales */
+    margin-top: 10px; /* Separa el bloque de pílulas del párrafo anterior */
+}
+
+/* Tipografía de las pílulas (Opcional: Ajusta el tamaño de fuente si lo deseas) */
+.tags-container span {
+    font-family: var(--font-text);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.discrim {
+    font-style: italic;
+    background-color: #5CA9F6;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.recha {
+    font-style: italic;
+    background-color: #EFADE4;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.viol {
+    font-style: italic;
+    background-color: #5CA9F6;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.transf {
+    font-style: italic;
+    background-color: #EFADE4;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.excl {
+    font-style: italic;
+    background-color: #5CA9F6;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.bandeira {
+    border-radius: 20px;
+    border: solid 3px;
+}
