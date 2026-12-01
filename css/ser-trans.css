@@ -106,3 +106,16 @@
     }
     .bandeira img { height: 200px; }
 }
+
+.pill {
+    display: inline-block;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px 12px;
+    border: var(--border-pills);
+    border-radius: var(--radius-pills);
+}
+.pill--blue  { background-color: var(--btn-form); }
+.pill--pink  { background-color: var(--pink); }
+.pill--white { background-color: var(--white); }
