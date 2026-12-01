@@ -28,6 +28,11 @@
     grid-area: recorrido;
 }
 
+.footer__recorrido a{
+    color: var(--white);
+}
+
+
 .footer__sobre{
     grid-area: proyecto;
 }
