@@ -75,13 +75,16 @@
 .option{
     display: flex;
     align-items: center;
-    gap: 30px; 
+    gap:30px;
     border-bottom: 2px dashed var(--navy); 
     padding: 30px 0px 30px;
 }
+.mail{
+    border-bottom: none; 
+}
 
 .option__left{
-    width: 120px;
+    width: 110px;
     height: 62px;
     display: flex;
     justify-content: center;
@@ -95,11 +98,6 @@
     font-weight: 600;
 }
 
-
-.correo__img{
-    height: 62px;
-    width: auto;
-}
 
 .dates{
     display: flex;
