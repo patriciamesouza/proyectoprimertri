@@ -1,0 +1,62 @@
+.desafios {
+    background-color: var(--light-blue);
+}
+
+.contenido__desafios{
+
+}
+.contenido__desafios p{
+    font-size: 25px;
+}
+
+.desafios__graficos{
+    display: grid;
+    grid-template-areas: "discriminacion seguridad "
+                            "derechos inclusion";
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+}
+.discriminacion__desafios{
+    grid-area: discriminacion;
+
+}
+
+.seguridad__desafios{
+    grid-area: seguridad;
+}
+
+.derechos__desafios{
+    grid-area: derechos;
+}
+
+.inclusion__desafios{
+    grid-area: inclusion;
+
+}
+
+.img__desafios{
+    width: 230px;
+    height: auto;
+}
+
+.titulo__graficos {
+
+}
+
+.titulo__desafios {
+    margin-bottom: 20px;
+    font-size: 60px;
+}
+
+.discriminacion__visual {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 60px 0 60px;
+}
+
+.discriminacion_legenda {
+    font-size: 10px;
+}
+
