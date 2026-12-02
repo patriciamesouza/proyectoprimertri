@@ -1,0 +1,121 @@
+.ser-trans {
+    background-color: var(--pink);
+}
+
+.contenido__ser-trans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.sertransh2 {
+    width: 100%;
+    max-width: 950px;
+    text-align: right;
+    font-size: var(--font-size-title);
+    margin-bottom: 30px;
+}
+
+/* Card: más alto abajo para que la bandera lo sobreponga */
+.card__ser-trans {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    column-gap: 24px;
+    align-items: start;
+    width: 100%;
+    max-width: 950px;
+    padding: 30px 40px 170px;
+}
+
+.card__ser-trans p {
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
+.corazon {
+    width: 65px;
+    height: 65px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--yellow);
+    border: 3px solid var(--navy);
+    border-radius: var(--radius-circle);
+    box-shadow: 2px 2px 0 var(--navy);
+}
+
+.corazon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tags-container .pill {
+    margin-right: 0;
+    font-size: 18px;
+}
+
+/* Bandera: sobrepone el borde inferior del card */
+.bandeira {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 780px;
+    margin-top: -130px;
+    border: var(--border-cards-btns);
+    border-radius: 40px;
+    box-shadow: var(--shadow-mid);
+    overflow: hidden;
+}
+
+.bandeira img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .contenido__ser-trans {
+        padding: 120px 24px 50px;
+    }
+    .sertransh2 {
+        font-size: 44px;
+        text-align: left;
+    }
+    .card__ser-trans {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+        padding: 24px 20px 120px;
+    }
+    .card__ser-trans p { font-size: 18px; }
+    .bandeira {
+        margin-top: -90px;
+        width: 92%;
+    }
+    .bandeira img { height: 200px; }
+}
+
+.pill {
+    display: inline-block;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px 12px;
+    border: var(--border-pills);
+    border-radius: var(--radius-pills);
+}
+.pill--blue  { background-color: var(--btn-form); }
+.pill--pink  { background-color: var(--pink); }
+.pill--white { background-color: var(--white); }
