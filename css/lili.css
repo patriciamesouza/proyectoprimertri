@@ -1,0 +1,102 @@
+.lili{
+    background-color: var(--light-blue); 
+}
+
+.contenido__lili {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 40px;
+    gap: 60px; 
+}    
+
+
+.card__lili{
+    margin-left: 45px;
+
+}
+
+
+.lilih2 {
+    line-height: 4;
+    margin-left: 45px;
+}
+
+.treinta{
+    font-style: italic;
+    background-color: #5CA9F6;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+
+}
+
+.treintayuno{
+    font-style: italic;
+    background-color:#EFADE4;;
+    border-radius: 100px;
+    border: 2px solid #060048;
+    padding: 5px 10px; 
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 0px;
+    margin-top: 3px;
+}
+
+.galeria-fotos {
+    position: relative;
+    width: 380px; 
+    height: 560px;
+    flex-shrink: 0;
+}
+
+.galeria-fotos .foto-topo, 
+.galeria-fotos .foto-medio, 
+.galeria-fotos .foto-baja {
+    position: absolute;
+    width: 210px; 
+    height: 270px;
+    background-color: var(--white);
+    border: var(--border-cards-btns);
+    border-radius: 20px;
+    box-shadow: var(--shadow-small);
+    overflow: hidden; 
+    transition: transform 0.3s ease;
+}
+.galeria-fotos img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.galeria-fotos .foto-topo {
+    top: 0;
+    right: 20px;
+    transform: rotate(8deg);
+    z-index: 1;
+}
+
+.galeria-fotos .foto-medio {
+    top: 180px;
+    right: -10px;
+    z-index: 2;
+}
+
+.galeria-fotos .foto-baja {
+    top: 335px ;
+    right: 40px ;
+    z-index: 3 ;
+}
+
+
+

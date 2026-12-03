@@ -1,5 +1,7 @@
 .hero{
     background-image: url(../imgs/background.png);
+}
+.contenido__hero{
     display: flex;
     flex-direction: column;
 }
@@ -12,10 +14,25 @@
 }
 
 .h1_1{
+    position: relative;
     align-self: flex-start;
 }
 
+.h1_1::after{
+    content: "";
+    position: absolute;
+    border-top: 4px dashed var(--navy);
+    border-right: 4px dashed var(--navy);
+    left: 100%;
+    top: 80%;
+    height: 100px;
+    width: 200px;
+    border-radius: 0 100px 0 0;
+    transform: rotate(20deg);
+}
+
 .h1_2{
+    position: relative;
     width: 130px;
     height: 130px;
     background-color: var(--yellow);
@@ -28,6 +45,19 @@
     padding-bottom: 25px; 
     box-shadow: var(--shadow-mid);    
     border: var(--border-cards-btns);  
+}
+
+.h1_2::after{
+    content: "";
+    position: absolute;
+    border-bottom: 4px dashed var(--navy);
+    border-left: 4px dashed var(--navy);
+    left: 10%;
+    top: 120%;
+    height: 60px;
+    width: 130px;
+    border-radius: 0 0 0 100px;
+    transform: rotate(20deg);
 }
 
 .h1_3{
