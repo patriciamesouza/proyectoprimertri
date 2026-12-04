@@ -39,6 +39,7 @@
 }
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 150px;
 
 }
 body {
@@ -57,7 +58,7 @@ section {
 }
 
 .contenido{
-    padding:150px 70px 50px
+    padding:10px 70px 50px
 }
 
 .card{
