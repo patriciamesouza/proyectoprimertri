@@ -2,6 +2,7 @@
     background-image: url(../imgs/background.png);
 }
 .contenido__hero{
+    padding-top: 160px;
     display: flex;
     flex-direction: column;
 }
