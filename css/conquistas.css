@@ -7,13 +7,16 @@
 }
 
 .conquistas__puente{
+    position:relative;
     background-color: var(--light-blue);
 }
 
 .contenido__conquistas__puente{
+    position: relative;
     display: grid;
     grid-template-columns: 4fr 2fr;
     gap: 40px;
+    z-index: 2;
 }
 
 .contenido__izquierdo{
@@ -298,9 +301,13 @@
     z-index: -10;
 }
 
-.liquido{
+.liquido__final{
     position: absolute;
     bottom:0%;
+}
+.liquido__inicio{
+    position: absolute;
+    top:0%;
 }
 
 
