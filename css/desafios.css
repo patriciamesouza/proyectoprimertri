@@ -5,9 +5,7 @@
 .contenido__desafios{
 
 }
-.contenido__desafios p{
-    font-size: 25px;
-}
+
 
 .desafios__graficos{
     display: grid;
@@ -19,7 +17,7 @@
 }
 .discriminacion__desafios{
     grid-area: discriminacion;
-
+    
 }
 
 .seguridad__desafios{
@@ -28,6 +26,10 @@
 
 .derechos__desafios{
     grid-area: derechos;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
 }
 
 .inclusion__desafios{
@@ -41,12 +43,16 @@
 }
 
 .titulo__graficos {
-
+    line-height: 2;
 }
 
 .titulo__desafios {
     margin-bottom: 20px;
     font-size: 60px;
+}
+.numero__texto{
+    display: flex;
+    gap:20px;
 }
 
 .discriminacion__visual {
@@ -56,7 +62,38 @@
     margin: 0 60px 0 60px;
 }
 
-.discriminacion_legenda {
-    font-size: 10px;
+.seguridad__visual {
+    display: flex;
+    justify-content: space-around;
 }
+
+.discriminacion_legenda {
+    font-size: 15px;
+}
+
+.textos_graficos {
+    font-size: 25px;
+    line-height: 1.1;
+    text-align: left;
+    
+}
+
+.numero_grande1{
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 2;
+    display: flex;
+    justify-content: left;
+    white-space: nowrap;
+}
+
+.legenda_inclusion  {
+    font-size: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
 
