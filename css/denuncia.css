@@ -4,6 +4,7 @@
 
 .titulo__denuncia{
     margin-bottom: 10px;
+    font-size: var(--font-size-title);
 }
 .denuncia__intro{
     line-height: 40px;

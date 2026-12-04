@@ -14,7 +14,7 @@
 
 .sertransh2 {
     width: 100%;
-    max-width: 950px;
+    max-width: 1200px;
     text-align: right;
     font-size: var(--font-size-title);
     margin-bottom: 30px;
@@ -26,12 +26,12 @@
     column-gap: 24px;
     align-items: start;
     width: 100%;
-    max-width: 950px;
+    max-width: 1200px;
     padding: 30px 40px 170px;
 }
 
 .card__ser-trans p {
-    font-size: 22px;
+    font-size: 30px;
     line-height: 1.4;
     margin-bottom: 1rem;
 }

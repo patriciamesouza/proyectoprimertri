@@ -12,16 +12,16 @@
     gap: 60px; 
 }    
 
-
-.card__lili{
-    margin-left: 45px;
-
+.card__lili p{
+    line-height: 1.4;
+}
+.lili__izquierda{
+    margin-left: 50px;
 }
 
-
 .lilih2 {
-    line-height: 4;
-    margin-left: 45px;
+    margin-bottom: 20px;
+    font-size: var(--font-size-title);
 }
 
 .treinta{

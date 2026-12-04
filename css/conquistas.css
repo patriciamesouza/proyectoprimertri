@@ -49,11 +49,11 @@
     position: absolute;
     left: -30%;
     top: 80%;
-    width: 260px;
-    height: 400px;
+    width: 180px;
+    height: 130px;
     border-top: 4px dashed var(--navy);
     border-left: 4px dashed var(--navy);
-    border-radius: 100px 0px 0px 100px;
+    border-radius: 100px 0px 0px 0px;
     transform: rotate(-30deg);
 }
 
