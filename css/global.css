@@ -58,7 +58,9 @@ section {
 }
 
 .contenido{
-    padding:10px 70px 50px
+    padding: 10px 70px 50px;
+    position: relative;   
+    z-index: 1;
 }
 
 .card{
@@ -93,4 +95,24 @@ a{
     border: var(--border-pills);
     border-radius: var(--radius-pills);
     padding: 10px 20px;
+}
+
+.pill {
+    display: inline-block;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px 12px;
+    border: var(--border-pills);
+    border-radius: var(--radius-pills);
+}
+
+.liquido__final{
+    position: absolute;
+    bottom:0%;
+}
+
+.liquido__inicio{
+    position: absolute;
+    top:0%;
 }

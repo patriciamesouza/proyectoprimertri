@@ -301,15 +301,6 @@
     z-index: -10;
 }
 
-.liquido__final{
-    position: absolute;
-    bottom:0%;
-}
-.liquido__inicio{
-    position: absolute;
-    top:0%;
-}
-
 
 .conexion__conquistas__desafios{
     background-color: var(--yellow);
