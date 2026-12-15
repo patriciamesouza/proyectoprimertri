@@ -1,17 +1,17 @@
 
 
-.conquistas__puente__h2{
+.achievements__bridge__h2{
     font-size: 100px;
     text-align: end;
 
 }
 
-.conquistas__puente{
+.achievements__bridge{
     position:relative;
     background-color: var(--light-blue);
 }
 
-.contenido__conquistas__puente{
+.content__achievements__bridge{
     position: relative;
     display: grid;
     grid-template-columns: 4fr 2fr;
@@ -19,21 +19,21 @@
     z-index: 2;
 }
 
-.contenido__izquierdo{
+.content__left{
     display: flex;
     flex-direction: column;
     gap: 30px;
 }
-.tag_conquista{
+.tag_achievement{
     background-color: var(--yellow);
     font-size: 25px;
     align-self: flex-start;
 }
-.card_conquista{
+.card_achievement{
     align-self: flex-start;
     margin-right: 20px;
 }
-.pasaporte{
+.passport{
     position: relative;
     margin: 50px;
     background-color: var(--paper);
@@ -44,32 +44,32 @@
     border-radius: 30px;
     z-index: 2;
 }
-.pasaporte::after{
+.passport::after{
     content: "";
     position: absolute;
-    left: -30%;
+    left: -32%;
     top: 80%;
-    width: 180px;
-    height: 130px;
+    width: 200px;
+    height: 126px;
     border-top: 4px dashed var(--navy);
     border-left: 4px dashed var(--navy);
     border-radius: 100px 0px 0px 0px;
     transform: rotate(-30deg);
 }
 
-.titulo__pasaporte{
+.title__passport{
     font-size: 17px;
     color: #686868;
     margin: 15px 0px 20px;
 }
 
-.informaciones__pasaporte{
+.info__passport{
     display: flex;
     flex-direction: row;
     gap:20px;
 }
 
-.foto__pasaporte{
+.photo__passport{
     background-color: var(--paper-dark);
     width: 120px;
     height: 160px;
@@ -77,42 +77,42 @@
     border-radius: 30px;
 }
 
-.pasaporte__datos{
+.passport__data{
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.pasaporte__label{
+.passport__label{
     margin: 10px 0px 0px;
     font-size: 17px;
     color: #686868;
 
 }
 
-.pasaporte__nombre{
+.passport__name{
     font-weight: 700;
 }
 
-.linea__pasaporte{
+.line__passport{
     background-color:#949292;
     height: 10px;
     border-radius: 50px;
 }
 
-.linea__pasaporte1{
+.line__passport1{
     width: 270px;
 }
 
-.linea__pasaporte2{
+.line__passport2{
     width: 200px;
 }
 
-.linea__pasaporte3{
+.line__passport3{
     width: 250px;
 }
 
-.sello{
+.stamp{
     background-color: color-mix(in srgb, var(--paper) 95%, transparent);
     color: var(--red);
     font-family: var(--font-title);
@@ -130,23 +130,23 @@
     transform: rotate(-30deg);
 }
 
-.contenido__derecho{
+.content__right{
     display: flex;
     flex-direction: column;
     gap: 40px;
 }
 
-.btn__conquistas{
+.btn__achievements{
     align-self: flex-end;
 }
 
 
-.conquistas__timeline{
+.achievements__timeline{
     background-color: var(--pink);
     position: relative;
 }
 
-.contenido__conquistas__timeline{ 
+.content__achievements__timeline{ 
     display: grid;
     grid-template-areas:
     "card_1 card_2 card_3"
@@ -156,14 +156,14 @@
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 0.7fr 0.5fr 1fr;
 }
-.h2__conquistas__timeline{
+.h2__achievements__timeline{
     position: relative;
     grid-area: header;
     font-size: 80px;
     justify-self: center;
     align-self: flex-end;
 }
-.tag__conquista__timeline{
+.tag__achievement__timeline{
     grid-area: tag;
     background-color: var(--yellow);
     font-size: 20px;
@@ -172,7 +172,7 @@
 }
 
 
-.card__conquistas__timeline{
+.card__achievements__timeline{
     z-index: 3;
     position: relative;
     justify-self:center;
@@ -221,7 +221,7 @@
     position: relative;
 }
 
-.h4__anyo{
+.h4__year{
     font-size: 30px;
     position: relative;
 }
@@ -263,7 +263,7 @@
     border-radius: 0px 0px 100px 0px;  
 }
 
-.h2__conquistas__timeline::before {
+.h2__achievements__timeline::before {
     content: "";
     position: absolute;
     left: -51%;
@@ -302,7 +302,7 @@
 }
 
 
-.conexion__conquistas__desafios{
+.connection__achievements__challenges{
     background-color: var(--yellow);
     font-family: var(--font-title);
     font-size: 40px;

@@ -19,6 +19,7 @@
     font-size: 22px;
     color: var(--gray);
 }
+
 .logo{
     width: 120px;
     height: 120px;
@@ -55,9 +56,9 @@ ul{
 }
 
 body:has(#lili:target)       .navbar a[href="#lili"],
-body:has(#ser-trans:target)  .navbar a[href="#ser-trans"],
-body:has(#conquistas:target) .navbar a[href="#conquistas"],
-body:has(#desafios:target)   .navbar a[href="#desafios"] {
+body:has(#being-trans:target)  .navbar a[href="#being-trans"],
+body:has(#achievements:target) .navbar a[href="#achievements"],
+body:has(#challenges:target)   .navbar a[href="#challenges"] {
     border: 2px solid var(--navy);
     background-color: var(--light-blue);
     border-radius: 50px;

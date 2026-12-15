@@ -1,10 +1,10 @@
-.ser-trans {
+.being-trans {
     background-color: var(--pink);
     position: relative;
     z-index: 0;
 }
 
-.contenido__ser-trans {
+.content__being-trans {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -12,7 +12,7 @@
     min-height: 100vh;
 }
 
-.sertransh2 {
+.beingtransh2 {
     width: 100%;
     max-width: 1200px;
     text-align: right;
@@ -20,7 +20,7 @@
     margin-bottom: 30px;
 }
 
-.card__ser-trans {
+.card__being-trans {
     display: grid;
     grid-template-columns: 65px 1fr;
     column-gap: 24px;
@@ -30,13 +30,13 @@
     padding: 30px 40px 170px;
 }
 
-.card__ser-trans p {
+.card__being-trans p {
     font-size: 30px;
     line-height: 1.4;
     margin-bottom: 1rem;
 }
 
-.corazon {
+.heart {
     width: 65px;
     height: 65px;
     padding: 12px;
@@ -49,7 +49,7 @@
     box-shadow: 2px 2px 0 var(--navy);
 }
 
-.corazon img {
+.heart img {
     width: 100%;
     height: 100%;
     object-fit: contain;
@@ -65,11 +65,10 @@
 .tags-container .pill {
     margin-right: 0;
     font-size: 18px;
-    
+    font-weight: bold;
 }
 
-/* Bandera: sobrepone el borde inferior del card */
-.bandeira {
+.flag {
     position: relative;
     z-index: 2;
     width: 100%;
@@ -81,7 +80,7 @@
     overflow: hidden;
 }
 
-.bandeira img {
+.flag img {
     width: 100%;
     height: 300px;
     object-fit: cover;
@@ -89,27 +88,32 @@
 }
 
 @media (max-width: 900px) {
-    .contenido__ser-trans {
+    .content__being-trans {
         padding: 120px 24px 50px;
     }
-    .sertransh2 {
+    .beingtransh2 {
         font-size: 44px;
         text-align: left;
     }
-    .card__ser-trans {
+    .card__being-trans {
         grid-template-columns: 1fr;
         row-gap: 16px;
         padding: 24px 20px 120px;
     }
-    .card__ser-trans p { font-size: 18px; }
-    .bandeira {
+    .card__being-trans p { font-size: 18px; }
+    .flag {
         margin-top: -90px;
         width: 92%;
     }
-    .bandeira img { height: 200px; }
+    .flag img { height: 200px; }
 }
 
-.pill--blue  { background-color: var(--btn-form); }
-.pill--pink  { background-color: var(--pink); }
-.pill--white { background-color: var(--white); }
-
+.pill--blue { 
+    background-color: var(--light-blue); 
+}
+.pill--pink  { 
+    background-color: var(--pink);
+}
+.pill--white { 
+    background-color: var(--white); 
+}

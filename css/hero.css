@@ -1,7 +1,7 @@
 .hero{
     background-image: url(../imgs/background.png);
 }
-.contenido__hero{
+.content__hero{
     padding-top: 160px;
     display: flex;
     flex-direction: column;
@@ -64,14 +64,14 @@
 .h1_3{
     align-self: flex-end;
 } 
-.hero_tag_inicio{
+.hero_tag_start{
     align-self: flex-start;
     background-color: var(--white);
     font-size: 25px;
     transform: rotate(-4deg);
 }
 
-.hero_tag_final{
+.hero_tag_end{
     align-self: flex-end;
     background-color: var(--white);
     font-size: 25px;

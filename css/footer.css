@@ -2,10 +2,10 @@
     background-color: var(--footer-bg);
     display: grid;
     grid-template-areas: 
-                        "ayuda ayuda recorrido proyecto"
-                        "ayuda ayuda recorrido proyecto"
-                        "ayuda ayuda recuerda recuerda"
-                        "gracias gracias gracias gracias";
+                        "help help route project"
+                        "help help route project"
+                        "help help remember remember"
+                        "thanks thanks thanks thanks";
     grid-template-columns: 0.5fr 0.75fr 0.75fr 1fr;
     gap: 30px;
     padding: 50px;
@@ -18,42 +18,42 @@
     line-height: 1.5;
 }
 .footer__card{
-    grid-area: ayuda;
+    grid-area: help;
     color: var(--navy);
     justify-self: start;
     margin-right: 40px;
 }
 
-.footer__recorrido{
-    grid-area: recorrido;
+.footer__route{
+    grid-area: route;
 }
 
-.footer__recorrido a{
+.footer__route a{
     color: var(--white);
 }
 
 
-.footer__sobre{
-    grid-area: proyecto;
+.footer__about{
+    grid-area: project;
 }
 
-.footer__sobre p{
+.footer__about p{
     margin-bottom: 20px;
 }
 
-.footer__recuerda{
-    grid-area: recuerda;
+.footer__remember{
+    grid-area: remember;
 }
 
 .footer__thank-you{
-    grid-area: gracias;
+    grid-area: thanks;
 }
 
 .footer__thank-you p{
     font-size: 25px;
 }
 
-.recorrido__list {
+.route__list {
     display: flex;
     flex-direction: column; 
     align-items: flex-start; 
@@ -63,7 +63,7 @@
     font-size: 20px;
 }
 
-.sobre__list{
+.about__list{
     display: flex;
     flex-direction: column; 
     align-items: flex-start; 
@@ -116,7 +116,7 @@
     margin-bottom: 10px;
 }
 
-.titulos__secciones__footer{
+.titles__sections__footer{
     margin-bottom: 10px;
 }
 

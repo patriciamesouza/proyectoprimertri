@@ -1,23 +1,23 @@
-.denuncia{
+.report{
     background-color: var(--pink);
 }
 
-.titulo__denuncia{
+.title__report{
     margin-bottom: 10px;
     font-size: var(--font-size-title);
 }
-.denuncia__intro{
+.report__intro{
     line-height: 40px;
 }
 
-.card__formulario{
+.card__form{
     width: 380px;
 }
-.label__formulario{
+.label__form{
     font-size: 25px;
     margin-top: 10px;
 }
-.campo__formulario{
+.field__form{
     font-family: var(--font-text);
     height: 40px;
     border-radius: 10px;
@@ -25,44 +25,43 @@
     font-size: 20px;
     border: 1px solid;
 }
-.formulario__denuncia{
+.form__report{
     display:flex;
     flex-direction: column;
     gap: 10px;
 }
-.titulo__formulario{
+.title__form{
     margin-bottom: 5px;
 }
 
-.subtitulo__formulario{
+.subtitle__form{
     font-size: 20px;
     color: color-mix(in srgb, var(--navy) 50%, white);
     margin-bottom: 20px;
 
 }
 
-.btn__denuncia{
+.btn__report{
     font-size: 25px;
     background-color: var(--btn-form);
     margin-top: 20px;
 }
 
-.denuncia__contenedor{
+.report__container{
     margin-top: 20px;
     display: flex;
     flex-direction: row;
     justify-content: center;
     gap: 40px;
 }
-.mapa__denuncia{
+.map__report{
     background-color: #BFE7F8;
     width: 550px;
     height: 450px;
 
 }
 
-.img__mapa{
+.img__map{
     width: 500px;
     height: 500px;
 }
-
