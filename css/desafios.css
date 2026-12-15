@@ -4,16 +4,63 @@
 }
 
 .title__challenges { 
-    font-size: 60px; margin-bottom: 20px; }
+    font-size: 60px; 
+    margin-bottom: 20px; 
+}
 
 .challenges__charts {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 60px;
+    align-items: start; 
 }
 
+.card__summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.card__summary::-webkit-details-marker {
+    display: none;
+}
+
+.card__icon {
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1;
+    transition: transform 0.25s ease;
+    margin-left: 16px;
+}
+
+.card[open] .card__icon {
+    transform: rotate(45deg);
+}
+
+.card__body {
+    margin-top: 12px;
+    animation: fadeSlideDown 0.25s ease-out;
+}
+
+@keyframes fadeSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
 .title__charts { 
-    line-height: 2; }
+    line-height: 1.2; 
+    margin: 0;
+}
 
 .texts_charts {
     font-size: 25px;
@@ -23,7 +70,9 @@
 }
 
 .img__challenges { 
-    width: 230px; max-width: 100%; height: auto; }
+    width: 230px; 
+    max-width: 100%; 
+    height: auto; }
 
 .discrimination__visual,
 .safety__visual {
@@ -35,7 +84,8 @@
 }
 
 .discrimination_caption { 
-    font-size: 15px; max-width: 180px; }
+    font-size: 15px; 
+    max-width: 180px; }
 
 .number__text {
     display: grid;
@@ -68,7 +118,11 @@
     background: #f4ade3;
 }
 .dots span:last-child {
-    background: #94bcfc; }
+    background: #94bcfc; 
+}
 
 .caption_inclusion { 
-    font-size: 15px; text-align: left; margin: 8px 0 0; }
+    font-size: 15px; 
+    text-align: left; 
+    margin: 8px 0 0;
+}

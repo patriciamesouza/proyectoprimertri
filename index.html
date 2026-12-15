@@ -15,7 +15,6 @@
     <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
-
     <header class="header">
         <a href="#hero">
             <img src="imgs/logo.png" alt="Igualdad y Visibilidad Trans" class="logo">
@@ -30,9 +29,7 @@
             </ul>
         </nav>
     </header>
-
     <main>
-
         <section id="hero" class="hero">
             <div class="content content__hero">
                 <div class="tag hero_tag_start"> Dinamarca · 1930</div>
@@ -47,14 +44,9 @@
                 <div class="lili__left">
                 <h2 class="lilih2">Lili Elbe: la pionera</h2>
                 <div class="card card__lili">
-                    <p><span class="year_1930">1930</span>
-                    La pintora danesa Lili Elbe fue una de las primeras 
-                    mujeres trans en someterse a cirugías de afirmación de género. Viajó a Alemania 
-                    para vivir abiertamente como mujer y consiguió un pasaporte con su nombre.</p>
-                    <p><span class="year_1931">1931</span> Murió tras su última operación, pero 
-                        su valentía abrió camino a la lucha trans.</p></div>
-                    </div>
-    
+                    <p><span class="year_1930">1930</span>La pintora danesa Lili Elbe fue una de las primeras mujeres trans en someterse a cirugías de afirmación de género. Viajó a Alemania para vivir abiertamente como mujer y consiguió un pasaporte con su nombre.</p>
+                    <p><span class="year_1931">1931</span> Murió tras su última operación, pero su valentía abrió camino a la lucha trans.</p></div>
+                </div>
                 <div class="photo-gallery">
                     <img class="photo-top" src="imgs/Lili 1.jpg" alt="Foto superior">
 
@@ -177,54 +169,109 @@
                 <h2 class="title__challenges">Desafíos</h2>
                 <div class="challenges__charts">
 
-                    <div class="card discrimination__challenges">
-                        <h3 class="title__charts">Discriminación laboral</h3>
-                        <p class="texts_charts">Probabilidad de sufrir discriminación laboral en España</p>
-                        <div class="discrimination__visual">
-                            <img class="img__challenges" src="imgs/graf_1.png" alt="68% sufre discriminación, 32% no">
-                            <p class="discrimination_caption">68% de las personas trans dicen sufrir discriminación laboral.</p>
-                        </div>
-                    </div>
-
-                    <div class="card safety__challenges">
-                        <h3 class="title__charts">Seguridad</h3>
-                        <p class="texts_charts">Agresiones físicas o sexuales en España</p>
-                        <div class="safety__visual">
-                            <img class="img__challenges" src="imgs/graf_2.png" alt="LGTBI+ 12%, mujeres trans 27%, hombres trans y no binarias 21%">
-                        </div>
-                    </div>
-
-                    <div class="card rights__challenges">
-                        <h3 class="title__charts">Derechos</h3>
-                        <div class="number__text">
-                            <p class="big_number1">+15.800</p>
-                            <p class="texts_charts">personas cambiaron su sexo en el registro sin informes médicos gracias a la Ley Trans</p>
-                        </div>
-                        <div class="number__text">
-                            <div>
-                                <p class="big_number1">3 de 4</p>
-                                <div class="dots" aria-hidden="true">
-                                    <span></span><span></span><span></span><span></span>
-                                </div>
+                    <details class="card discrimination__challenges">
+                        <summary class="card__summary">
+                            <h3 class="title__charts">Discriminación laboral</h3>
+                            <span class="card__icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="card__body">
+                            <p class="texts_charts">Probabilidad de sufrir discriminación laboral en España</p>
+                            <div class="discrimination__visual">
+                                <img class="img__challenges" src="imgs/graf_1.png" alt="68% sufre discriminación, 32% no">
+                                <p class="discrimination_caption">68% de las personas trans dicen sufrir discriminación laboral.</p>
                             </div>
-                            <p class="texts_charts">dejaron de usar algún servicio público por discriminación o miedo</p>
                         </div>
-                    </div>
+                    </details>
 
-                    <div class="card inclusion__challenges">
-                        <h3 class="title__charts">Inclusión social</h3>
-                        <p class="texts_charts">Desempleo en personas trans</p>
-                        <p class="caption_inclusion">Hasta el 33% de las personas trans en España está desempleada</p>
-                        <div class="safety__visual">
-                            <img class="img__challenges" src="imgs/graf_3.png" alt="33% desempleadas, 67% resto">
+                    <details class="card safety__challenges">
+                        <summary class="card__summary">
+                            <h3 class="title__charts">Seguridad</h3>
+                            <span class="card__icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="card__body">
+                            <p class="texts_charts">Agresiones físicas o sexuales en España</p>
+                            <div class="safety__visual">
+                                <img class="img__challenges" src="imgs/graf_2.png" alt="LGTBI+ 12%, mujeres trans 27%, hombres trans y no binarias 21%">
+                            </div>
                         </div>
-                    </div>
+                    </details>
+
+                    <details class="card rights__challenges">
+                        <summary class="card__summary">
+                            <h3 class="title__charts">Derechos</h3>
+                            <span class="card__icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="card__body">
+                            <div class="number__text">
+                                <p class="big_number1">+15.800</p>
+                                <p class="texts_charts">personas cambiaron su sexo en el registro sin informes médicos gracias a la Ley Trans</p>
+                            </div>
+                            <div class="number__text">
+                                <div>
+                                    <p class="big_number1">3 de 4</p>
+                                    <div class="dots" aria-hidden="true">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <p class="texts_charts">dejaron de usar algún servicio público por discriminación o miedo</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="card inclusion__challenges">
+                        <summary class="card__summary">
+                            <h3 class="title__charts">Inclusión social</h3>
+                            <span class="card__icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="card__body">
+                            <p class="texts_charts">Desempleo en personas trans</p>
+                            <p class="caption_inclusion">Hasta el 33% de las personas trans en España está desempleada</p>
+                            <div class="safety__visual">
+                                <img class="img__challenges" src="imgs/graf_3.png" alt="33% desempleadas, 67% resto">
+                            </div>
+                        </div>
+                    </details>
 
                 </div>
             </div>
         </section>
 
         <section id="report" class="report">
+
+            <div class="infinite-strip">
+                <div class="strip-content">
+                <div class="text-group">
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                </div>
+
+                <div class="text-group" aria-hidden="true">
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                    <span>VISIBILIDAD</span>
+                    <span>•</span>
+                </div>
+                </div>
+            </div>
+
             <div class="content">
                 <h2 class="title__report">Denuncia</h2>
                 <p class="report__intro">Cuéntanos qué ha pasado. Cada denuncia aparece como un punto en el mapa para que sea posible ver la violencia que muchas veces pasa desapercibida. Y no tengas miedo, la denuncia es completamente anónima.</p>
@@ -243,13 +290,12 @@
                         </form>
                     </div>
                     <div class="card map__report">
-                        <img class="img__challenges" src="./imgs/es.svg" alt="" class="img__map">
+                        <img src="./imgs/es.svg" alt="Mapa de españa" class="img__map">
                     </div>
                 </div>
             </div>
         </section>
     </main>
-
     <footer class="footer">
         <div class="card footer__card">
             <h3 class="footer__card__title">¿Necesitas ayuda?</h3>

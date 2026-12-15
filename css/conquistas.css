@@ -182,6 +182,8 @@
     display: flex;
     flex-direction: column;
     gap: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
 
@@ -237,7 +239,6 @@
     border-left: 4px dashed var(--navy);
     border-radius: 0 0 0 40px;
 }
-
 .card__2007::after {
     content: "";
     position: absolute;
@@ -250,7 +251,6 @@
     border-radius: 50px 40px 40px 0px;
     transform: rotate(20deg); 
 }
-
 .card__2009::after {
     content: "";
     position: absolute;
@@ -262,7 +262,6 @@
     border-bottom: 4px dashed var(--navy);
     border-radius: 0px 0px 100px 0px;  
 }
-
 .h2__achievements__timeline::before {
     content: "";
     position: absolute;
@@ -274,7 +273,6 @@
     border-left: 4px dashed var(--navy);
     border-radius: 100px 0px 100px 0px; 
 }
-
 .card__2011::after {
     content: "";
     position: absolute;
@@ -301,7 +299,6 @@
     z-index: -10;
 }
 
-
 .connection__achievements__challenges{
     background-color: var(--yellow);
     font-family: var(--font-title);
@@ -311,3 +308,32 @@
     transform: rotate(-7deg);
     left: 30%;
 }
+
+.card__achievements__timeline {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card__achievements__timeline .h4__year {
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.card__achievements__timeline:hover .h4__year {
+    transform: translateX(6px);
+    color: var(--light-blue);
+}
+
+.card__achievements__timeline p {
+    opacity: 0.35;
+    filter: blur(3px);
+    transform: translateY(4px);
+    transition: opacity 0.3s ease, filter 0.3s ease, transform 0.3s ease;
+}
+
+.card__achievements__timeline:hover p,
+.card__achievements__timeline:focus-within p {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+

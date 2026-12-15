@@ -62,6 +62,45 @@
 }
 
 .img__map{
-    width: 500px;
-    height: 500px;
+    width: 100%;
+}
+
+
+.infinite-strip {
+    width: 100%;
+    overflow: hidden;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 16px 0;
+    display: flex;
+    user-select: none;
+}
+
+.strip-content {
+    display: flex;
+    width: max-content; 
+    animation: slide 15s linear infinite;
+}
+
+.text-group {
+    display: flex;
+    align-items: center;
+    white-space: nowrap; 
+    display: inline-flex;
+}
+
+.text-group span {
+    font-size: 40px;
+    text-transform: uppercase;
+    padding-right: 50px; 
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
 }

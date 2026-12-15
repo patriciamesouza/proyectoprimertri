@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
 :root {
     --white: #FFFFFF;
     --gray: #06060691;
@@ -14,7 +13,7 @@
     --footer-bg: #1400FF;
 
     --font-title: 'Fraunces', serif;
-    --font-text: 'Newsreader', serif;
+    --font-text: "DM Sans", sans-serif;
     
     --shadow-small: 4px 4px 0 var(--navy);   
     --shadow-mid: 8px 8px 0 var(--navy);   
